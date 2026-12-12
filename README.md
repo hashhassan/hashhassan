@@ -24,10 +24,6 @@
 </p>
 ---
 
-### 🌱 Currently Building
-
-- **Link/Doc Directory API** — a containerized Express/PostgreSQL microservice, deploying to AWS ECS Fargate
-- Working through a structured roadmap: Linux → AWS Core → IAM/CLI → Networking/VPC → Terraform → CI/CD → Containers → Certification
 
 ### 📌 Featured Projects
 
