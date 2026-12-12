@@ -9,12 +9,10 @@
 
 ### 🚀 About Me
 
-- 🎓 5th Semester BS Software Engineering student at **BIIT Rawalpindi** (Class Topper, 3.82 GPA)
-- ☁️ Currently interning at **Decode Labs** (Cloud Computing) and part of the **10Pearls Shine Internship Program** (.NET Fullstack track)
+- 🎓 6th Semester BS Software Engineering student at **BIIT Rawalpindi** (Class Topper, 3.82 GPA)
 - 🛠️ Building hands-on cloud projects — from serverless apps to containerized microservices on AWS
 - 📚 Documenting my entire cloud/DevOps learning journey in a structured Obsidian vault
 - 🎯 Targeting DevOps / Cloud Engineering roles in Islamabad/Rawalpindi
-- 💪 When I'm not coding, I'm probably at a home dumbbell workout
 
 ---
 
